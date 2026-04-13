@@ -21,19 +21,19 @@ TensorFlow / Keras
 Scikit-learn
 Pandas, NumPy
 Matplotlib, Seaborn
-⚙️ Installation
-Clone the repository:
-git clone https://github.com/your-username/breast-cancer-prediction.git
-cd breast-cancer-prediction
-Install dependencies:
+
+## ⚙️ Installation
+
+Install the required libraries:
+
+bash
 pip install -r requirements.txt
+
 ▶️ Usage
 
-Run the Jupyter Notebook:
+Open the notebook and run all cells:
 
 jupyter notebook
-
-Open:
 
 Breast Cancer Classification.ipynb
 🧪 Model Details
